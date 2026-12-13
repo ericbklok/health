@@ -1,6 +1,9 @@
 # 香港長者認知功能自我篩查及求診套裝 (Hong Kong Cognitive Screening & Doctor Visit Kit)
 
-> **免責聲明 / Disclaimer:** 本套裝為原創香港繁體中文非正式篩查及記錄工具，**不可代替正式醫療診斷**。請帶同已填寫的紙本前往家庭醫生、老人科或腦神經科求診，並由醫生安排經香港驗證的 **HK-MoCA** 等臨床評估。
+> [!WARNING]
+> **Disclaimer / 免責聲明:** This is **just a fun, unofficial personal project** and **should NOT be used for anything real** (no real medical, clinical, screening, or diagnostic use). It is unvalidated and provided purely for experimental/educational exploration. If you have any real health or memory concerns, please consult a qualified healthcare professional.
+>
+> 本項目**純屬趣味及非官方個人實驗作品，切勿用於任何實際用途**（不可作真實醫療、臨床篩查或診斷用途）。如有任何實際健康或記憶疑慮，請直接諮詢合資格醫生。
 
 ## 1. 認知功能自我篩查練習（4 頁 A4，每次只須列印其中一卷）
 - **甲卷 (Form A):** [hk_cognitive_test_form_a.pdf](./hk_cognitive_test_form_a.pdf)
